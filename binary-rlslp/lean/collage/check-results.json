@@ -1,0 +1,118 @@
+{
+  "graphs": {
+    "edge": {
+      "bits": 2287573721,
+      "book": 1637,
+      "copies": 1681,
+      "margin": 44,
+      "min_cover": 1,
+      "p": 41,
+      "rules": 31894
+    },
+    "edge_cuts": {
+      "bits": 2287573721,
+      "book": 1637,
+      "copies": 1681,
+      "margin": 44,
+      "min_cover": 1,
+      "p": 41,
+      "rules": 40299
+    },
+    "matching": {
+      "bits": 110135394966,
+      "book": 4825,
+      "copies": 5041,
+      "margin": 216,
+      "min_cover": 2,
+      "p": 71,
+      "rules": 176218
+    },
+    "matching_cuts": {
+      "bits": 110135394966,
+      "book": 4825,
+      "copies": 5041,
+      "margin": 216,
+      "min_cover": 2,
+      "p": 71,
+      "rules": 201423
+    },
+    "star": {
+      "bits": 156894174491,
+      "book": 5253,
+      "copies": 5329,
+      "margin": 76,
+      "min_cover": 1,
+      "p": 73,
+      "rules": 197096
+    },
+    "star_cuts": {
+      "bits": 156894174491,
+      "book": 5253,
+      "copies": 5329,
+      "margin": 76,
+      "min_cover": 1,
+      "p": 73,
+      "rules": 223741
+    },
+    "triangle": {
+      "bits": 46300336022,
+      "book": 3657,
+      "copies": 3721,
+      "margin": 64,
+      "min_cover": 2,
+      "p": 61,
+      "rules": 119007
+    },
+    "triangle_cuts": {
+      "bits": 46300336022,
+      "book": 3657,
+      "copies": 3721,
+      "margin": 64,
+      "min_cover": 2,
+      "p": 61,
+      "rules": 137612
+    }
+  },
+  "interval": [
+    [
+      2,
+      3,
+      4,
+      5
+    ],
+    [
+      6,
+      7,
+      8,
+      9
+    ]
+  ],
+  "lean": [
+    "'Round23.pay' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Round23.power_step' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Round23.charge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Round23.recover' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Round23.binary_recover' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Round23.upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Round23.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Round23.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Round23.Thin.power' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Round23.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Round23.witness' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "mixed": {
+    "changed": 2479,
+    "grammars": 2500,
+    "seed": 230023
+  },
+  "small_cases": 2044,
+  "stress": {
+    "exponent_bits": 4097,
+    "kept": [
+      11,
+      4
+    ],
+    "max_hidden_length_after": 68,
+    "output": "010101010101001010101010101010010101010101010"
+  }
+}

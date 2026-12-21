@@ -1,0 +1,25 @@
+{
+  "description": "Additional collage proof sources, copied unchanged from round 23.",
+  "source_directory": "rounds/round23",
+  "sha256": {
+    "Approximation.lean": "81c9766d5506f4e8112b4664acb66cd149b3efaced002558e482c642fa4dad5e",
+    "Bank.lean": "fa11dd4dd56930be98f19ee5c85add6501ec821d0f0bf2d01b346f52d3399420",
+    "Scan.lean": "56d0a38e93ba1f7512aa5bf86af3d846fbfbc40b2b0dc9422c94526daa66fb99",
+    "Binary.lean": "15936a39869c28416e3e0528126db6b3a7a1bba8ea1d068de121aa567ab324cd",
+    "Book.lean": "180cbc6340da5ef66a0552c68165703996c3a0eab70e005fe9a7360c7f34e0aa",
+    "Witness.lean": "381bfadfecdca9146bd57faf1def3ba137bb6199e3e932cdd47e6a45e40c0fc4",
+    "Decision.lean": "952e2b1d888cae634d57ea6f1a08601893539564eacaae1d730a5c60e888cda7",
+    "Edges.lean": "f712bc9f4d2a32fba11c5dde1ae27c577b99c91409e3683f7d011f993555de13",
+    "Bounded.lean": "051ea72d8633154532f3d63e5226032219f5a69b870b331aa2bd6c475041ae6b",
+    "Ranges.lean": "76535b941a609fa0693cc26f36ce5b2d37452af35b2915fbd118033b77cec70c",
+    "Thin.lean": "378932bb1bc3617dc4d03cb010c3c3ec7fb7f364053de13450cc4cf85f2cf969",
+    "Operations.lean": "6953dc03c10d070d857a3a3ae16450d8d6cf065e1323d453b999db3be065242e",
+    "Recovery.lean": "e4794040b4c98230def531df72100c83dd3efc23cb9574080f2e12b12f451734"
+  },
+  "integration_sha256": {
+    "Together.lean": "872922f59daefbe286890f5e1250667d1e32665fcf11f5d1402ae9623f6f9fd3",
+    "check-main.sh": "b7191a638e7d3e62209caef9aeaf01f2a072aabcf77a2b17788073f966249e63",
+    "check-proofs.py": "fd3ad757b4c6339c00af0ea58c0b5cc5907df3fad6fe003f381c92acfb03c554",
+    "collage/check_round23.py": "8dc82c2e283e2cf0c4de6fa2bbf45f211f290b31982534382141ffa4b8c111e0"
+  }
+}

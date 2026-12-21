@@ -1,0 +1,8 @@
+{
+  "description": "Main reduction theorem and checkers; original exploration proofs are unchanged.",
+  "sha256": {
+    "Main.lean": "a43b431ccad089ce504be0377611f6cc005377b3e7337e7ed5db1a7771a4b26d",
+    "check-main.sh": "f616d4113c2d259fc74f8a953bfbba1ac4f48018eb9dcf5609e832b5ea78f0f1",
+    "check-proofs.py": "739521beff2ebfb75a1f4c735ab84141aad3e81db331b7a0eb41e237f8c3da73"
+  }
+}

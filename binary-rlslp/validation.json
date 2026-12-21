@@ -1,0 +1,68 @@
+{
+  "tiny": "passed",
+  "arithmetic": {
+    "graphs": 1094,
+    "threshold_comparisons": 6138,
+    "alphabet_sizes": 993
+  },
+  "intervals": {
+    "sources": 164,
+    "windows": 241410,
+    "powers_without_anchor": 4373,
+    "powers_with_anchor": 751,
+    "grammars": 656
+  },
+  "complete_single_edge": {
+    "vertices": 2,
+    "edges": [
+      [
+        0,
+        1
+      ]
+    ],
+    "cover": [
+      0
+    ],
+    "prime": 37,
+    "letters": 370,
+    "width": 9,
+    "copies": 1369,
+    "word_length": 1122580,
+    "sha256": "d53908488c2ddd8aa99c601c3a603a44f2a718b2294ada1d89dc5d5b4ccebd94",
+    "margin": false,
+    "certificate_bits": 1187352,
+    "budget": 25816,
+    "codebook": 1175,
+    "projected_joins": 24641,
+    "reachable_rules": 25812,
+    "no_case_margin": 194
+  },
+  "approximation_single_edge": {
+    "vertices": 2,
+    "edges": [
+      [
+        0,
+        1
+      ]
+    ],
+    "cover": [
+      0
+    ],
+    "prime": 67,
+    "letters": 670,
+    "width": 10,
+    "copies": 4489,
+    "word_length": 4040100,
+    "sha256": "099363d2ef48fcea5f2b023ff77a40e003b3ee9c7fec4726212a842288641e8e",
+    "margin": true,
+    "certificate_bits": 3979296,
+    "budget": 82940,
+    "codebook": 2139,
+    "projected_joins": 80801,
+    "reachable_rules": 82902,
+    "no_case_margin": 2350
+  },
+  "seconds": 10.65,
+  "lean_rerun": false,
+  "lean_note": "This runner executes Python checks only; run bash lean/check-main.sh for the self-contained Lean build."
+}

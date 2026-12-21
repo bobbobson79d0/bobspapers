@@ -1,0 +1,14 @@
+{
+  "description": "Entry points, independent checkers, and single-interval proof modules.",
+  "sha256": {
+    "Main.lean": "a43b431ccad089ce504be0377611f6cc005377b3e7337e7ed5db1a7771a4b26d",
+    "Together.lean": "f89928775ff3454fd4781114e2193a5a3ea67ce55fad601c4c9e409932c2acd2",
+    "check-main.sh": "bd482917a38249dc9f2dbfaec9ef6db7005c29d10aa3359ec26f528f70d0f44d",
+    "check-proofs.py": "504cbddd3ea94d719080df19e19a5be6c8b132f415d219d2cc47939e1ef89663",
+    "Ledger.lean": "7d025c4b0d5453afba994886ac2ed81f804b2b6be3d9fae3b52fe4ae1b66c438",
+    "Runs.lean": "046a9404257087203e704ccdab8eb8ea73e4544415d5556d7455a1d217420daf",
+    "Grammar.lean": "812b9402f4a477cd396aebf18985e4aea981aadefaaedb7665fb23447aefe998",
+    "Covers.lean": "723607492302d1b1f11d4148b4dd503bd8bd034354b3698ed40aa09f2067dee3",
+    "Margins.lean": "07c808df0fa1b27e23f8c977c1c60a748825ec53111399b76cb59332f162c1ac"
+  }
+}

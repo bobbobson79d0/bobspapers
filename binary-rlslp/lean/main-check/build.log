@@ -1,0 +1,296 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Checking Marker.lean ...
+Checking Projection.lean ...
+Checking Cuts.lean ...
+Checking Lines.lean ...
+Checking Pieces.lean ...
+Checking Cover.lean ...
+Checking Soundness.lean ...
+Checking Library.lean ...
+Checking Construction.lean ...
+Checking Threshold.lean ...
+Checking Numbers.lean ...
+Checking Shared.lean ...
+Checking Reduction.lean ...
+Checking Graph.lean ...
+Checking Size.lean ...
+Checking Sync.lean ...
+Checking Powers.lean ...
+Checking BinaryProjection.lean ...
+Checking Hom.lean ...
+Checking BinaryReduction.lean ...
+Checking Certificate.lean ...
+Checking Gap.lean ...
+Checking BinaryChecks.lean ...
+'Round20.sync' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round20.same_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round20.power_invisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round20.power_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round20.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round20.small_morph' depends on axioms: [propext, Quot.sound]
+'Round20.binary_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round20.bounded_witness' depends on axioms: [propext, Quot.sound]
+'Round20.ratio' depends on axioms: [propext, Quot.sound]
+'Round20.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round20.Example.one_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Main.lean ...
+BinaryRLSLP.main_reduction (H : Graph) {p : Nat} (prime : ∀ (d : Nat), d ∣ p → d = 1 ∨ d = p)
+  (large : 8 * (H.q + 2) < p) :
+  have Q := p * (H.q + 2);
+  have b := width Q;
+  have C := cost b Q;
+  2 * C < p * p ∧
+    ∃ text,
+      ¬none ∈ text ∧
+        List.length text = p * p * (6 * H.vs.length + 6 * H.es.length + 2) * (4 * b + 5) ∧
+          (∀ (k : Nat),
+              BinarySmall text (p * p * (6 * H.vs.length + 3 * H.es.length + 2 + k) - 1 + C) ↔
+                ∃ cs, Covers H cs ∧ cs.length ≤ k) ∧
+            (∀ (s : Nat), BinarySmall text s ↔ BoundedCertificate text s) ∧
+              ∀ (τ h j : Nat),
+                MinimumCover H τ →
+                  MinimumGrammar text h →
+                    1 ≤ τ →
+                      H.vs.length ≤ 4 * τ →
+                        H.es.length ≤ 3 * τ →
+                          BinarySmall text j →
+                            ∃ cs, Covers H cs ∧ τ ≤ cs.length ∧ h * (cs.length - τ) ≤ 73 * τ * (j - h)
+'BinaryRLSLP.main_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Bank.lean ...
+'Round23.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Ranges.lean ...
+Checking Operations.lean ...
+'Round23.power_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Scan.lean ...
+'Round23.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Edges.lean ...
+Checking Recovery.lean ...
+'Round23.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Binary.lean ...
+'Round23.binary_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Book.lean ...
+'Round23.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Decision.lean ...
+'Round23.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Approximation.lean ...
+'Round23.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Thin.lean ...
+'Round23.Thin.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Bounded.lean ...
+'Round23.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Witness.lean ...
+'Round23.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Together.lean ...
+structure BinaryHardness.Theorem11Results : Prop
+number of parameters: 0
+fields:
+  BinaryHardness.Theorem11Results.rlslpReduction : ∀ (H : Round19.Graph) {p : Nat},
+      (∀ (d : Nat), d ∣ p → d = 1 ∨ d = p) →
+        8 * (H.q + 2) < p →
+          have Q := p * (H.q + 2);
+          have b := Round19.width Q;
+          have C := Round20.cost b Q;
+          2 * C < p * p ∧
+            ∃ text,
+              ¬none ∈ text ∧
+                List.length text = p * p * (6 * H.vs.length + 6 * H.es.length + 2) * (4 * b + 5) ∧
+                  (∀ (k : Nat),
+                      Round20.BinarySmall text (p * p * (6 * H.vs.length + 3 * H.es.length + 2 + k) - 1 + C) ↔
+                        ∃ cs, BinaryRLSLP.Covers H cs ∧ cs.length ≤ k) ∧
+                    (∀ (s : Nat), Round20.BinarySmall text s ↔ BinaryRLSLP.BoundedCertificate text s) ∧
+                      ∀ (τ h j : Nat),
+                        BinaryRLSLP.MinimumCover H τ →
+                          BinaryRLSLP.MinimumGrammar text h →
+                            1 ≤ τ →
+                              H.vs.length ≤ 4 * τ →
+                                H.es.length ≤ 3 * τ →
+                                  Round20.BinarySmall text j →
+                                    ∃ cs,
+                                      BinaryRLSLP.Covers H cs ∧ τ ≤ cs.length ∧ h * (cs.length - τ) ≤ 73 * τ * (j - h)
+  BinaryHardness.Theorem11Results.oneSidedDecision : ∀ (H : Round19.Graph),
+      (∀ (u v : Nat), (u, v) ∈ H.es → u ≠ v) →
+        ∀ {p : Nat},
+          (∀ (d : Nat), d ∣ p → d = 1 ∨ d = p) →
+            4 * (H.q + 2) ≤ p →
+              have Q := p * (H.q + 2);
+              Round23.cost Q < p * p ∧
+                ∃ w,
+                  List.length w ≤ p * p * (6 * H.vs.length + 6 * H.es.length + 2) * (Q * Q) ∧
+                    ∀ (k : Nat),
+                      Round23.Feasible w (p * p * (6 * H.vs.length + 3 * H.es.length + 2 + k) - 1 + Round23.cost Q) ↔
+                        ∃ cs, (∀ (u v : Nat), (u, v) ∈ H.es → u ∈ cs ∨ v ∈ cs) ∧ cs.length ≤ k
+  BinaryHardness.Theorem11Results.oneSidedApproximation : ∀ (G : Round19.Layout) {vs : List Nat} {es : List (Nat × Nat)}
+      {q τ h j : Nat},
+      G.items = Round19.graphItems vs es →
+        es ≠ [] →
+          (∀ (u v : Nat), (u, v) ∈ es → u ≠ v) →
+            (∀ (u v : Nat), (u, v) ∈ es → u ∈ vs ∧ v ∈ vs) →
+              G.Fits q →
+                2 * Round23.cost (G.Q q) ≤ G.p * G.p →
+                  1 ≤ τ →
+                    vs.length ≤ 4 * τ →
+                      es.length ≤ 3 * τ →
+                        (∃ cs, (∀ (u v : Nat), (u, v) ∈ es → u ∈ cs ∨ v ∈ cs) ∧ cs.length ≤ τ) →
+                          (∀ (s : Nat), Round23.Feasible (Round23.target G q) s → h ≤ s) →
+                            Round23.Feasible (Round23.target G q) j →
+                              ∃ cs,
+                                (∀ (u v : Nat), (u, v) ∈ es → u ∈ cs ∨ v ∈ cs) ∧ h * (cs.length - τ) ≤ 73 * τ * (j - h)
+  BinaryHardness.Theorem11Results.oneSidedCertificates : ∀ (w : Round23.Bits),
+      w ≠ [] →
+        ∀ (K : Nat),
+          have s := min K (2 * List.length w - 1);
+          have B := List.length w + 2 * s + 3;
+          Round23.Feasible w K ↔
+            ∃ out,
+              Round23.Bounded B out ∧ w ∈ out ∧ out.length ≤ s ∧ ∀ (x : Round23.Bits), x ∈ out → List.length x ≤ B ^ s
+constructor:
+  BinaryHardness.Theorem11Results.mk
+    (rlslpReduction :
+      ∀ (H : Round19.Graph) {p : Nat},
+        (∀ (d : Nat), d ∣ p → d = 1 ∨ d = p) →
+          8 * (H.q + 2) < p →
+            have Q := p * (H.q + 2);
+            have b := Round19.width Q;
+            have C := Round20.cost b Q;
+            2 * C < p * p ∧
+              ∃ text,
+                ¬none ∈ text ∧
+                  List.length text = p * p * (6 * H.vs.length + 6 * H.es.length + 2) * (4 * b + 5) ∧
+                    (∀ (k : Nat),
+                        Round20.BinarySmall text (p * p * (6 * H.vs.length + 3 * H.es.length + 2 + k) - 1 + C) ↔
+                          ∃ cs, BinaryRLSLP.Covers H cs ∧ cs.length ≤ k) ∧
+                      (∀ (s : Nat), Round20.BinarySmall text s ↔ BinaryRLSLP.BoundedCertificate text s) ∧
+                        ∀ (τ h j : Nat),
+                          BinaryRLSLP.MinimumCover H τ →
+                            BinaryRLSLP.MinimumGrammar text h →
+                              1 ≤ τ →
+                                H.vs.length ≤ 4 * τ →
+                                  H.es.length ≤ 3 * τ →
+                                    Round20.BinarySmall text j →
+                                      ∃ cs,
+                                        BinaryRLSLP.Covers H cs ∧
+                                          τ ≤ cs.length ∧ h * (cs.length - τ) ≤ 73 * τ * (j - h))
+    (oneSidedDecision :
+      ∀ (H : Round19.Graph),
+        (∀ (u v : Nat), (u, v) ∈ H.es → u ≠ v) →
+          ∀ {p : Nat},
+            (∀ (d : Nat), d ∣ p → d = 1 ∨ d = p) →
+              4 * (H.q + 2) ≤ p →
+                have Q := p * (H.q + 2);
+                Round23.cost Q < p * p ∧
+                  ∃ w,
+                    List.length w ≤ p * p * (6 * H.vs.length + 6 * H.es.length + 2) * (Q * Q) ∧
+                      ∀ (k : Nat),
+                        Round23.Feasible w (p * p * (6 * H.vs.length + 3 * H.es.length + 2 + k) - 1 + Round23.cost Q) ↔
+                          ∃ cs, (∀ (u v : Nat), (u, v) ∈ H.es → u ∈ cs ∨ v ∈ cs) ∧ cs.length ≤ k)
+    (oneSidedApproximation :
+      ∀ (G : Round19.Layout) {vs : List Nat} {es : List (Nat × Nat)} {q τ h j : Nat},
+        G.items = Round19.graphItems vs es →
+          es ≠ [] →
+            (∀ (u v : Nat), (u, v) ∈ es → u ≠ v) →
+              (∀ (u v : Nat), (u, v) ∈ es → u ∈ vs ∧ v ∈ vs) →
+                G.Fits q →
+                  2 * Round23.cost (G.Q q) ≤ G.p * G.p →
+                    1 ≤ τ →
+                      vs.length ≤ 4 * τ →
+                        es.length ≤ 3 * τ →
+                          (∃ cs, (∀ (u v : Nat), (u, v) ∈ es → u ∈ cs ∨ v ∈ cs) ∧ cs.length ≤ τ) →
+                            (∀ (s : Nat), Round23.Feasible (Round23.target G q) s → h ≤ s) →
+                              Round23.Feasible (Round23.target G q) j →
+                                ∃ cs,
+                                  (∀ (u v : Nat), (u, v) ∈ es → u ∈ cs ∨ v ∈ cs) ∧
+                                    h * (cs.length - τ) ≤ 73 * τ * (j - h))
+    (oneSidedCertificates :
+      ∀ (w : Round23.Bits),
+        w ≠ [] →
+          ∀ (K : Nat),
+            have s := min K (2 * List.length w - 1);
+            have B := List.length w + 2 * s + 3;
+            Round23.Feasible w K ↔
+              ∃ out,
+                Round23.Bounded B out ∧
+                  w ∈ out ∧ out.length ≤ s ∧ ∀ (x : Round23.Bits), x ∈ out → List.length x ≤ B ^ s) :
+    BinaryHardness.Theorem11Results
+BinaryHardness.main_result : BinaryHardness.Theorem11Results
+'BinaryHardness.main_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+BinaryRLSLP.main_reduction (H : Round19.Graph) {p : Nat} (prime : ∀ (d : Nat), d ∣ p → d = 1 ∨ d = p)
+  (large : 8 * (H.q + 2) < p) :
+  have Q := p * (H.q + 2);
+  have b := Round19.width Q;
+  have C := Round20.cost b Q;
+  2 * C < p * p ∧
+    ∃ text,
+      ¬none ∈ text ∧
+        List.length text = p * p * (6 * H.vs.length + 6 * H.es.length + 2) * (4 * b + 5) ∧
+          (∀ (k : Nat),
+              Round20.BinarySmall text (p * p * (6 * H.vs.length + 3 * H.es.length + 2 + k) - 1 + C) ↔
+                ∃ cs, BinaryRLSLP.Covers H cs ∧ cs.length ≤ k) ∧
+            (∀ (s : Nat), Round20.BinarySmall text s ↔ BinaryRLSLP.BoundedCertificate text s) ∧
+              ∀ (τ h j : Nat),
+                BinaryRLSLP.MinimumCover H τ →
+                  BinaryRLSLP.MinimumGrammar text h →
+                    1 ≤ τ →
+                      H.vs.length ≤ 4 * τ →
+                        H.es.length ≤ 3 * τ →
+                          Round20.BinarySmall text j →
+                            ∃ cs, BinaryRLSLP.Covers H cs ∧ τ ≤ cs.length ∧ h * (cs.length - τ) ≤ 73 * τ * (j - h)
+Round23.reduction (H : Round19.Graph) (loops : ∀ (u v : Nat), (u, v) ∈ H.es → u ≠ v) {p : Nat}
+  (prime : ∀ (d : Nat), d ∣ p → d = 1 ∨ d = p) (large : 4 * (H.q + 2) ≤ p) :
+  have Q := p * (H.q + 2);
+  Round23.cost Q < p * p ∧
+    ∃ w,
+      List.length w ≤ p * p * (6 * H.vs.length + 6 * H.es.length + 2) * (Q * Q) ∧
+        ∀ (k : Nat),
+          Round23.Feasible w (p * p * (6 * H.vs.length + 3 * H.es.length + 2 + k) - 1 + Round23.cost Q) ↔
+            ∃ cs, (∀ (u v : Nat), (u, v) ∈ H.es → u ∈ cs ∨ v ∈ cs) ∧ cs.length ≤ k
+Round23.transfer (G : Round19.Layout) {vs : List Nat} {es : List (Nat × Nat)} {q τ h j : Nat}
+  (items : G.items = Round19.graphItems vs es) (ne : es ≠ []) (loops : ∀ (u v : Nat), (u, v) ∈ es → u ≠ v)
+  (ends : ∀ (u v : Nat), (u, v) ∈ es → u ∈ vs ∧ v ∈ vs) (alphabet : G.Fits q)
+  (margin : 2 * Round23.cost (G.Q q) ≤ G.p * G.p) (active : 1 ≤ τ) (vertices : vs.length ≤ 4 * τ)
+  (edges : es.length ≤ 3 * τ) (cover : ∃ cs, (∀ (u v : Nat), (u, v) ∈ es → u ∈ cs ∨ v ∈ cs) ∧ cs.length ≤ τ)
+  (lower : ∀ (s : Nat), Round23.Feasible (Round23.target G q) s → h ≤ s) (g : Round23.Feasible (Round23.target G q) j) :
+  ∃ cs, (∀ (u v : Nat), (u, v) ∈ es → u ∈ cs ∨ v ∈ cs) ∧ h * (cs.length - τ) ≤ 73 * τ * (j - h)
+Round23.witness (w : Round23.Bits) (ne : w ≠ []) (K : Nat) :
+  have s := min K (2 * List.length w - 1);
+  have B := List.length w + 2 * s + 3;
+  Round23.Feasible w K ↔
+    ∃ out, Round23.Bounded B out ∧ w ∈ out ∧ out.length ≤ s ∧ ∀ (x : Round23.Bits), x ∈ out → List.length x ≤ B ^ s
+'BinaryRLSLP.main_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round23.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round23.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Round23.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Ledger.lean ...
+'Ledger39.init' depends on axioms: [propext, Quot.sound]
+'Ledger39.more' depends on axioms: [propext]
+'Ledger39.grow' depends on axioms: [propext]
+'Ledger39.validStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger39.reserve' does not depend on any axioms
+'Ledger39.allocate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger39.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Runs.lean ...
+'Ledger39.bridge' depends on axioms: [propext, Quot.sound]
+'Ledger39.inheritHit' depends on axioms: [propext, Quot.sound]
+'Ledger39.oldPure' depends on axioms: [propext]
+'Ledger39.oldTag' depends on axioms: [propext]
+'Ledger39.pureJoin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger39.anchoredJoin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger39.pureClip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger39.ends' depends on axioms: [propext, Quot.sound]
+'Ledger39.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Grammar.lean ...
+'Ledger39.clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger39.assemble' depends on axioms: [propext, Quot.sound]
+'Ledger39.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger39.subGaps' depends on axioms: [propext, Quot.sound]
+'Ledger39.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger39.see' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger39.grammarLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Covers.lean ...
+'Ledger39.divide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger39.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Margins.lean ...
+'Margin39.counter' depends on axioms: [propext, Quot.sound]
+'Margin39.noLoss' depends on axioms: [propext, Quot.sound]
+'Margin39.base' depends on axioms: [propext, Quot.sound]
+'Margin39.recover' depends on axioms: [propext, Quot.sound]
+'Margin39.transfer' depends on axioms: [propext, Quot.sound]

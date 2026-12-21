@@ -1,0 +1,94 @@
+{
+  "Marker.lean": {
+    "source": "rounds/round15/Marker.lean",
+    "sha256": "9094a7fa5da949a2c3aa2c5c2e7b098734693350745c60ee8a2d95317f0ce007"
+  },
+  "Projection.lean": {
+    "source": "rounds/round15/Projection.lean",
+    "sha256": "b676c219bb70d612564f797e7f85f1fffb5475b1e25e98038fbec939af15d609"
+  },
+  "Cuts.lean": {
+    "source": "rounds/round19/Cuts.lean",
+    "sha256": "0b468ce0cdbbf4cf7b3737308d88925cd969196febdd1cc999ba390b1865d896"
+  },
+  "Lines.lean": {
+    "source": "rounds/round19/Lines.lean",
+    "sha256": "1bba9a40a1543accc9e1da781497836ecf012e2fdcf0d9112e418b9b6b6f0461"
+  },
+  "Pieces.lean": {
+    "source": "rounds/round19/Pieces.lean",
+    "sha256": "b1ec359a1ed288398e85f83b5d328fed86822c435743c3444876327c5bdfc9aa"
+  },
+  "Cover.lean": {
+    "source": "rounds/round19/Cover.lean",
+    "sha256": "1fb47bb3c0d125da9e982425497ffb120d84d5d92471ada736663e1ddab17af9"
+  },
+  "Soundness.lean": {
+    "source": "rounds/round19/Soundness.lean",
+    "sha256": "409b760568e0e2dee1ab806e4a641ce5172dac2f81ddca742f2ce1b160fb985f"
+  },
+  "Library.lean": {
+    "source": "rounds/round19/Library.lean",
+    "sha256": "974045de6a98d713e5e7c8cceecae9c7610c82e15e5b2e7996b77fe6f6ba0477"
+  },
+  "Construction.lean": {
+    "source": "rounds/round19/Construction.lean",
+    "sha256": "d721de98ab289d5830d1c03e987a875187952d7c2510905b07c3239fa45484c4"
+  },
+  "Threshold.lean": {
+    "source": "rounds/round19/Threshold.lean",
+    "sha256": "3cf72f4fff1462e81ad9075e68a8ab5ac56cd6f2ad2eadeea9e318a180878b83"
+  },
+  "Numbers.lean": {
+    "source": "rounds/round19/Numbers.lean",
+    "sha256": "61edd88068013c8b3595f7094d651e7205fc7e1880f25a1783a3f552be7d9a46"
+  },
+  "Shared.lean": {
+    "source": "rounds/round19/Shared.lean",
+    "sha256": "16d3ba30b97aa3297e5cfe1d3cc82412fad952d36a36edd478dbe9ffd9155808"
+  },
+  "Reduction.lean": {
+    "source": "rounds/round19/Reduction.lean",
+    "sha256": "6b13b4b98f09cff2421a45e6004292f2f6d6a193a648f6f8c589e8f25b323aae"
+  },
+  "Graph.lean": {
+    "source": "rounds/round19/Graph.lean",
+    "sha256": "d45d3b6393452ffbc4ee4b7110f4be144f176acd0274cadbb0b87f68e5d21fb8"
+  },
+  "Size.lean": {
+    "source": "rounds/round19/Size.lean",
+    "sha256": "811c31b0bda2de0b5372d9d43b707e006bf394e26b362bf4b6086272c6d93384"
+  },
+  "Sync.lean": {
+    "source": "rounds/round20/Sync.lean",
+    "sha256": "042377b718eea232cd64841d6ea60d86c820895606460a04590ad360aa31b8aa"
+  },
+  "Powers.lean": {
+    "source": "rounds/round20/Powers.lean",
+    "sha256": "fdc408921c70f988f77a7ebb4fd95fdb67704995859cb30b20d1d04ef7a94a96"
+  },
+  "BinaryProjection.lean": {
+    "source": "rounds/round20/BinaryProjection.lean",
+    "sha256": "162f6b2d7c4c5c0130ccefaeb0484e4f5624d48c2b55867b064d0598a81624af"
+  },
+  "Hom.lean": {
+    "source": "rounds/round20/Hom.lean",
+    "sha256": "a8115bdc4cccc33ae02a9ed9de9ef1e541bf52762d8d43d902d47b3fe45c9e0d"
+  },
+  "BinaryReduction.lean": {
+    "source": "rounds/round20/BinaryReduction.lean",
+    "sha256": "c6f719eae89eadbc44dd6bcabdaa551d9fe6cae3bf10f6a038fb868c255bf66b"
+  },
+  "Certificate.lean": {
+    "source": "rounds/round20/Certificate.lean",
+    "sha256": "5591cb861de72101a0fcf9c173638239fd7dbe3e600a33a8df9b017dc83d3ce5"
+  },
+  "Gap.lean": {
+    "source": "rounds/round20/Gap.lean",
+    "sha256": "7d1d5a09667dcfa52c15dae868a19fe49e0c66697bfdaa04fbcfb6cf57789746"
+  },
+  "BinaryChecks.lean": {
+    "source": "rounds/round20/BinaryChecks.lean",
+    "sha256": "bab26a74025fadfe5ea647c1c2c5f42cd39a5d92a7bf6d4034100e5bff4f3070"
+  }
+}
